@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>McDonald's Menu</title>
+
+    <style>
+        body {
+            background-color: lightyellow;
+            font-family: Arial;
+            margin: 0;
+        }
+
+        h1 {
+            background-color: red;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            width: 200px;
+            height: 250px;
+            background-color: white;
+            border: 2px solid red;
+            padding: 15px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        .image {
+            font-size: 55px;
+            margin: 10px;
+        }
+
+        h3 {
+            color: red;
+        }
+
+        button {
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 10px;
+        }
+
+        @media (max-width: 600px) {
+            .menu {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>McDonald's Food Menu</h1>
+
+    <div class="menu">
+
+        <div class="card">
+            <div class="image">🍔</div>
+            <h3>Big Mac</h3>
+            <p>Price: ₹199</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="card">
+            <div class="image">🍟</div>
+            <h3>French Fries</h3>
+            <p>Price: ₹99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="card">
+            <div class="image">🍕</div>
+            <h3>Pizza</h3>
+            <p>Price: ₹149</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="card">
+            <div class="image">🥤</div>
+            <h3>Cold Drink</h3>
+            <p>Price: ₹79</p>
+            <button>Order Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

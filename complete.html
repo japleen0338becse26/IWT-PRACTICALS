@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Page</title>
+</head>
+
+<body bgcolor="lightyellow">
+
+    <!-- Heading -->
+    <h1 align="center">Student Registration</h1>
+
+    <hr>
+
+    <!-- Introduction -->
+    <h2>Welcome Students!</h2>
+
+    <p>
+        Welcome to our student registration page.
+        Please fill in the form below carefully.
+    </p>
+
+    <!-- Link -->
+    <p>
+        Visit our
+        <a href="https://www.chitkara.edu.in/" target="_blank">
+            University Website
+        </a>
+    </p>
+
+    <!-- Image -->
+    <h2>Our Campus</h2>
+
+    <img src="campus.jpg"
+         alt="Campus Image"
+         width="400"
+         height="250">
+
+    <hr>
+
+    <!-- Unordered List -->
+    <h2>Courses Available</h2>
+
+    <ul>
+        <li>Computer Science Engineering</li>
+        <li>Information Technology</li>
+        <li>Artificial Intelligence</li>
+        <li>Electronics Engineering</li>
+    </ul>
+
+    <!-- Ordered List -->
+    <h2>Registration Steps</h2>
+
+    <ol>
+        <li>Enter your personal details</li>
+        <li>Select your course</li>
+        <li>Enter your academic details</li>
+        <li>Submit the form</li>
+    </ol>
+
+    <!-- Table -->
+    <h2>Course Details</h2>
+
+    <table border="1" cellpadding="10" cellspacing="0" width="70%">
+        <thead>
+            <tr bgcolor="lightblue">
+                <th>Course</th>
+                <th>Duration</th>
+                <th>Mode</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>B.Tech CSE</td>
+                <td>4 Years</td>
+                <td>Full Time</td>
+            </tr>
+
+            <tr>
+                <td>B.Tech AI</td>
+                <td>4 Years</td>
+                <td>Full Time</td>
+            </tr>
+
+            <tr>
+                <td>B.Tech IT</td>
+                <td>4 Years</td>
+                <td>Full Time</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <!-- Form -->
+    <h2>Student Registration Form</h2>
+
+    <form>
+
+        <!-- Name -->
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name">
+
+        <br><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+
+        <br><br>
+
+        <!-- Password -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+
+        <br><br>
+
+        <!-- Date -->
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+
+        <br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label>
+
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label>
+
+        <br><br>
+
+        <!-- Hobbies -->
+        <label>Hobbies:</label>
+
+        <input type="checkbox" id="coding" name="hobby" value="coding">
+        <label for="coding">Coding</label>
+
+        <input type="checkbox" id="painting" name="hobby" value="painting">
+        <label for="painting">Painting</label>
+
+        <input type="checkbox" id="music" name="hobby" value="music">
+        <label for="music">Music</label>
+
+        <br><br>
+
+        <!-- Course -->
+        <label for="course">Select Course:</label>
+
+        <select id="course" name="course">
+            <option value="">--Select--</option>
+            <option value="cse">Computer Science Engineering</option>
+            <option value="ai">Artificial Intelligence</option>
+            <option value="it">Information Technology</option>
+            <option value="ece">Electronics Engineering</option>
+        </select>
+
+        <br><br>
+
+        <!-- Address -->
+        <label for="address">Address:</label>
+        <br>
+
+        <textarea id="address"
+                  name="address"
+                  rows="5"
+                  cols="40">
+        </textarea>
+
+        <br><br>
+
+        <!-- File Upload -->
+        <label for="photo">Upload Photo:</label>
+        <input type="file" id="photo" name="photo">
+
+        <br><br>
+
+        <!-- Range -->
+        <label for="experience">Coding Experience:</label>
+        <input type="range" id="experience" name="experience"
+               min="0" max="10">
+
+        <br><br>
+
+        <!-- Submit and Reset -->
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <hr>
+
+    <footer align="center">
+        <p>© 2026 Student Registration Portal</p>
+    </footer>
+
+</body>
+</html>

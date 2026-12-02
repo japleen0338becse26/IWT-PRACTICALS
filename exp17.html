@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Technology World</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+        }
+
+        header {
+            background-color: #101c3a;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            animation: slideDown 1.5s;
+        }
+
+        header h1 {
+            font-size: 35px;
+        }
+
+        nav {
+            background-color: #243b65;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            transition: 0.4s;
+        }
+
+        nav a:hover {
+            color: yellow;
+            transform: scale(1.2);
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 40px;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 15px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px gray;
+            transition: transform 0.5s, box-shadow 0.5s;
+            animation: appear 1.5s;
+        }
+
+        .card:hover {
+            transform: translateY(-12px) scale(1.04);
+            box-shadow: 0 10px 20px gray;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: transform 0.5s;
+        }
+
+        .card img:hover {
+            transform: scale(1.08) rotate(2deg);
+        }
+
+        button {
+            background-color: #101c3a;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.4s;
+        }
+
+        button:hover {
+            background-color: orange;
+            transform: scale(1.1);
+        }
+
+        .circle {
+            width: 40px;
+            height: 40px;
+            background-color:blue;
+            border-radius: 50%;
+            margin: 20px auto;
+            animation: bounce 2s infinite;
+        }
+
+        footer {
+            background-color: #101c3a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Keyframe Animations */
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-25px);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>TECHNOLOGY WORLD</h1>
+        <p>Explore the Future of Innovation</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Artificial Intelligence</a>
+        <a href="#">Robotics</a>
+        <a href="#">Innovation</a>
+    </nav>
+
+    <div class="circle"></div>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=500" alt="Artificial Intelligence">
+            <h2>Artificial Intelligence</h2>
+            <p>Discover how AI is transforming our world.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=500" alt="Robotics">
+            <h2>Robotics</h2>
+            <p>Learn about modern robots and automation.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=500" alt="Technology">
+            <h2>Technology</h2>
+            <p>Explore new inventions and technologies.</p>
+            <button>Explore</button>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 Technology World | All Rights Reserved
+    </footer>
+
+</body>
+</html>

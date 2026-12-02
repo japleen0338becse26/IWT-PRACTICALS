@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1020;
+            color: white;
+            line-height: 1.6;
+        }
+
+        /* NAVBAR */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(11, 16, 32, 0.85);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #7c5cff;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #8f7aff;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 100px 8% 50px;
+            background:
+                radial-gradient(circle at 80% 30%, #38247a 0%, transparent 30%),
+                radial-gradient(circle at 20% 70%, #152d65 0%, transparent 30%);
+        }
+
+        .hero-content {
+            max-width: 700px;
+        }
+
+        .hero h1 {
+            font-size: clamp(45px, 7vw, 80px);
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #8f7aff;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #b8bfd3;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .primary {
+            background: #7257ff;
+        }
+
+        .secondary {
+            border: 1px solid #555d78;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 100px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 50px;
+        }
+
+        .section-title span {
+            color: #8f7aff;
+        }
+
+        /* ABOUT */
+        .about {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            color: #b8bfd3;
+            font-size: 18px;
+        }
+
+        /* SKILLS */
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+        }
+
+        .skill {
+            background: #151b31;
+            padding: 30px;
+            border-radius: 18px;
+            text-align: center;
+            border: 1px solid #272e48;
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            transform: translateY(-8px);
+            border-color: #7257ff;
+        }
+
+        .skill h3 {
+            margin-top: 10px;
+        }
+
+        .skill p {
+            color: #9ea6bd;
+            margin-top: 5px;
+        }
+
+        /* PROJECTS */
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .project {
+            background: #151b31;
+            border-radius: 20px;
+            padding: 30px;
+            border: 1px solid #272e48;
+            transition: 0.3s;
+        }
+
+        .project:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .project .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .project h3 {
+            margin-bottom: 10px;
+        }
+
+        .project p {
+            color: #aeb5c9;
+        }
+
+        /* CONTACT */
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            color: #aeb5c9;
+            margin-bottom: 25px;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #080c18;
+            color: #7f879d;
+        }
+
+        /* MOBILE */
+        @media (max-width: 700px) {
+
+            nav {
+                padding: 15px 5%;
+            }
+
+            nav ul {
+                gap: 12px;
+                font-size: 14px;
+            }
+
+            .hero {
+                padding: 120px 5% 60px;
+            }
+
+            section {
+                padding: 70px 5%;
+            }
+
+            .buttons {
+                flex-direction: column;
+                width: fit-content;
+            }
+
+            .section-title {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">My<span>Portfolio</span></div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p>Hello, I'm</p>
+
+            <h1>
+                A <span>CSE Student</span><br>
+                Building the Future.
+            </h1>
+
+            <p>
+                I'm learning programming, web development and
+                exploring the world of technology one project at a time.
+            </p>
+
+            <div class="buttons">
+                <a href="#projects" class="btn primary">
+                    View Projects
+                </a>
+
+                <a href="#contact" class="btn secondary">
+                    Contact Me
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about">
+
+        <h2 class="section-title">
+            About <span>Me</span>
+        </h2>
+
+        <div class="about">
+
+            <p>
+                I'm a Computer Science Engineering student passionate
+                about technology and problem solving. I enjoy learning
+                programming, creating websites and experimenting with
+                new ideas.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+    <section id="skills">
+
+        <h2 class="section-title">
+            My <span>Skills</span>
+        </h2>
+
+        <div class="skills">
+
+            <div class="skill">
+                <div>💻</div>
+                <h3>C Programming</h3>
+                <p>Learning the fundamentals</p>
+            </div>
+
+            <div class="skill">
+                <div>🐍</div>
+                <h3>Python</h3>
+                <p>Basics & problem solving</p>
+            </div>
+
+            <div class="skill">
+                <div>🌐</div>
+                <h3>HTML & CSS</h3>
+                <p>Web development</p>
+            </div>
+
+            <div class="skill">
+                <div>⚡</div>
+                <h3>JavaScript</h3>
+                <p>Interactive websites</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects">
+
+        <h2 class="section-title">
+            My <span>Projects</span>
+        </h2>
+
+        <div class="projects">
+
+            <div class="project">
+
+                <div class="icon">🌐</div>
+
+                <h3>Personal Website</h3>
+
+                <p>
+                    A responsive personal portfolio website
+                    created using HTML and CSS.
+                </p>
+
+            </div>
+
+
+            <div class="project">
+
+                <div class="icon">🧮</div>
+
+                <h3>Calculator</h3>
+
+                <p>
+                    A simple calculator project designed
+                    to practice programming logic.
+                </p>
+
+            </div>
+
+
+            <div class="project">
+
+                <div class="icon">🚀</div>
+
+                <h3>Future Project</h3>
+
+                <p>
+                    Something exciting I'm currently
+                    learning and building.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+
+        <h2 class="section-title">
+            Let's <span>Connect</span>
+        </h2>
+
+        <p>
+            Interested in technology, projects or collaboration?
+        </p>
+
+        <a href="mailto:your@email.com" class="btn primary">
+            Send Me an Email
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 My Portfolio • Made with ❤️ and code
+        </p>
+
+    </footer>
+
+</body>
+</html>
